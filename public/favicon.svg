@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Jay Kakarla">
+  <rect width="64" height="64" rx="12" fill="#161216"/>
+  <path d="M23 13h8v28c0 8-4 13-12 13h-4v-8h3c4 0 5-2 5-6zM35 13h7v17l9-17h9L48 33l12 20h-9l-9-16v16h-7z" fill="#ff4b58"/>
+</svg>
